@@ -1,0 +1,11 @@
+# Core web framework
+flask>=2.0.0
+gevent>=21.0.0
+
+# Data processing dependencies (required by EMBER2024)
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# EMBER2024 package - will install its own ML dependencies (including polars)
+git+https://github.com/FutureComputing4AI/EMBER2024.git
